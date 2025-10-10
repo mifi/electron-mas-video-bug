@@ -8,7 +8,7 @@ yarn package
 open out/electron-mas-video-bug-forge-mas-arm64/electron-mas-video-bug-forge.app
 ```
 
-Download one of the below videos. Now using the file selector, select the video. It's reproducible with HEVC 4K 10-bit videos from iPhone. Examples (from [kodi](https://kodi.wiki/view/Samples)):
+Download one of the below videos. Now using the file selector, select the video. It's reproducible with HEVC 4K 10-bit videos from iPhone as well as 10 bit AV1. Examples (from [kodi](https://kodi.wiki/view/Samples)):
 - [iPhone11_4K-recorder_59.940DV+HLG.mov](https://drive.google.com/file/d/1cTRNwacsV-8J8PtcYNVDXBmGZF1SOynj/view)
 - [iPhone11_4K-recorder_59.940HDR10.mov](https://drive.google.com/file/d/1Ic9DZXMSo07EJMqCFaQRKSSrSw6y1mYv/view)
 
